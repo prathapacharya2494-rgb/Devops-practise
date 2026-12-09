@@ -1,5 +1,5 @@
 #!/bin/bash
 
-echo "git practice"
+echo "git practices"
 echo "iam conflict"
-status="inactive"
+status="active"
