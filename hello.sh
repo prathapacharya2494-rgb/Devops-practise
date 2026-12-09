@@ -1,4 +1,4 @@
 #!/bin/bash
 
-echo "git practice"
+echo "git practices"
 echo "iam conflict"
